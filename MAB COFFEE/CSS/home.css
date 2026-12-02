@@ -135,8 +135,8 @@ iframe {
 
 #contact-form,
 .about-card {
-  background-color: hsl(23, 59%, 45%);
-  color: whitesmoke;
+  background-color: #9c4d1f;
+  color: #ffffff;
 }
 
 #whats-new,
@@ -334,8 +334,8 @@ iframe {
 }
 
 #about-faqs .accordion-button:not(.collapsed) {
-  background-color: hsl(23, 59%, 45%);
-  color: whitesmoke;
+  background-color: #9c4d1f;
+  color: #ffffff;
   box-shadow: none;
 }
 
