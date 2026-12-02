@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <title>MAB Coffee | Menu</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore the full MAB Coffee menu — espresso classics, signature lattes, Americano foams, non-espresso drinks, cheesecake milktea, fruit teas, and baked cookies."
+    />
+    <link rel="icon" type="image/webp" href="Photos/logo.webp" />
+
+    <!-- Preconnect & Load Google Fonts in Parallel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload Background Texture -->
+    <link
+      rel="preload"
+      as="image"
+      href="Photos/Coffee.webp"
+      fetchpriority="high"
+    />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="CSS/home.css" />
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+    <header>
+      <nav class="navbar navbar-expand-sm navbar-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="Photos/logo.webp"
+              alt="MAB Coffee Logo"
+              width="48"
+              height="48"
+            />
+          </a>
+          <span class="navbar-title mb-0">MAB Coffee</span>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mynavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="product.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="menu-sheet">
+      <div class="container py-5">
+        <!-- Menu Header Row -->
+        <div class="row align-items-center text-center mb-3">
+          <div class="col-md-6">
+            <p class="small fw-bold text-uppercase mb-0">MAB COFFEE</p>
+            <h1 class="display-4 fw-bold mb-0">MENU</h1>
+          </div>
+          <div class="col-md-6 mt-3 mt-md-0">
+            <p class="small fw-semibold mb-0">Coffee?</p>
+            <h2 class="menu-tagline fw-bold mb-0">Always Mab Coffee</h2>
+          </div>
+        </div>
+
+        <!-- Best Seller Legend -->
+        <p class="text-center fw-semibold mb-5">
+          <span class="best-seller-star">&#9733;</span> Best Seller
+        </p>
+
+        <!-- 2-Column Full Menu -->
+        <div class="row g-5">
+          <!-- LEFT COLUMN -->
+          <div class="col-md-6">
+            <!-- Coffee -->
+            <div class="menu-group mb-4" id="coffee">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">Coffee</h3>
+                <div class="d-flex gap-4 fw-bold">
+                  <span>Grande</span>
+                  <span>Venti</span>
+                </div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Americano</span>
+                <div class="d-flex gap-5"><span>120</span><span>130</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Iced Latte</span>
+                <div class="d-flex gap-5"><span>130</span><span>140</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Mocha Latte</span>
+                <div class="d-flex gap-5"><span>140</span><span>150</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>White Mocha Latte</span>
+                <div class="d-flex gap-5"><span>140</span><span>150</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Dark Mocha Latte</span>
+                <div class="d-flex gap-5"><span>140</span><span>150</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Caramel
+                  Macchiato</span
+                >
+                <div class="d-flex gap-5"><span>150</span><span>160</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Hazelnut Latte</span>
+                <div class="d-flex gap-5"><span>140</span><span>150</span></div>
+              </div>
+            </div>
+
+            <!-- Signature's -->
+            <div class="menu-group mb-4" id="signatures">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">Signature's</h3>
+                <div class="d-flex gap-4 fw-bold">
+                  <span>Grande</span>
+                  <span>Venti</span>
+                </div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Mab Signature
+                  Latte</span
+                >
+                <div class="d-flex gap-5"><span>160</span><span>170</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Spanish Latte</span>
+                <div class="d-flex gap-5"><span>160</span><span>170</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Sea Salt Latte</span>
+                <div class="d-flex gap-5"><span>160</span><span>170</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Creme Brulee</span>
+                <div class="d-flex gap-5"><span>160</span><span>170</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Strawberry Foam Latte</span>
+                <div class="d-flex gap-5"><span>150</span><span>160</span></div>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Messy Taro
+                  Latte</span
+                >
+                <div class="d-flex gap-5"><span>160</span><span>170</span></div>
+              </div>
+            </div>
+
+            <!-- Americano Foam -->
+            <div class="menu-group mb-4" id="americano-foam">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">Americano Foam</h3>
+                <span class="fw-bold">Venti</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Mocha Foam</span><span>160</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>White Mocha Foam</span><span>160</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Dark Mocha Foam</span><span>150</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Salted Caramel
+                  Foam</span
+                >
+                <span>160</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Caramel Foam</span><span>160</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Hazelnut Foam</span><span>160</span>
+              </div>
+            </div>
+
+            <!-- Non-Espresso -->
+            <div class="menu-group mb-4" id="non-espresso">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">Non-Espresso</h3>
+                <span class="fw-bold">Venti</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Strawberry
+                  Cream Latte</span
+                >
+                <span>150</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Blueberry Cream Latte</span><span>150</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Mango Cream Latte</span><span>150</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Matcha Cream Latte</span><span>170</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Bamboo
+                  Charcoal</span
+                >
+                <span>150</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Matcha Latte</span><span>160</span>
+              </div>
+            </div>
+
+            <!-- Add Ons -->
+            <div class="menu-group mb-4" id="add-ons">
+              <h3 class="menu-category-title fw-bold mb-2">Add Ons</h3>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Extra Shot</span><span>50</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Oat</span><span>50</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Milk</span><span>40</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Flavoured Syrups</span><span>40</span>
+              </div>
+            </div>
+
+            <!-- Bake Goods -->
+            <div class="menu-group mb-4" id="bake-goods">
+              <h3 class="menu-category-title fw-bold mb-2">Bake Goods</h3>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>ASK THE BARISTA FOR THE AVAILABILITY</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Scoopable Cookies</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1 ps-4">
+                <span>Classic</span>
+                <span>70</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1 ps-4">
+                <span>Walnut</span>
+                <span>75</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1 ps-4">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Smores</span
+                >
+                <span>75</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1 ps-4">
+                <span>Red Velvet</span>
+                <span>80</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1 ps-4">
+                <span>Macadamia</span>
+                <span>100</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Brownies</span>
+                <span>50</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div class="col-md-6">
+            <!-- Cheesecake Milktea -->
+            <div class="menu-group mb-4" id="cheesecake-milktea">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">
+                  Cheesecake Milktea
+                </h3>
+                <span class="fw-bold">Venti</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Wintermelon Cheesecake</span><span>125</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Classic Cheesecake</span><span>125</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Oreo
+                  Cheesecake</span
+                >
+                <span>125</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Cheesecake Overload</span><span>140</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Dark Choco Cheesecake</span><span>125</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Okinawa Cheesecake</span><span>125</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Nutella Cheesecake</span><span>125</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Matcha Cheesecake</span><span>125</span>
+              </div>
+            </div>
+
+            <!-- Premium Milktea -->
+            <div class="menu-group mb-4" id="premium-milktea">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">
+                  Premium Milktea
+                </h3>
+                <span class="fw-bold">Venti</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Wintermelon</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Okinawa</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Red
+                  Velvet</span
+                >
+                <span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Dark Choco</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Taro</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Nutella</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Matcha</span><span>95</span>
+              </div>
+            </div>
+
+            <!-- Fruit Tea -->
+            <div class="menu-group mb-4" id="fruit-tea">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">Fruit Tea</h3>
+                <span class="fw-bold">Venti</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Green
+                  Apple</span
+                >
+                <span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Mango</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Lychee</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Peach</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Passion Fruit</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Strawberry</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Blueberry</span><span>95</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Kiwi</span><span>95</span>
+              </div>
+            </div>
+
+            <!-- Fruit Tea Series -->
+            <div class="menu-group" id="fruit-tea-series">
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-2"
+              >
+                <h3 class="menu-category-title fw-bold mb-0">
+                  Fruit Tea Series
+                </h3>
+                <span class="fw-bold">Venti</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Green Apple Lychee</span><span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Green Apple Strawberry</span><span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Mango Lychee</span><span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span class="fw-semibold"
+                  ><span class="best-seller-star">&#9733;</span> Mango
+                  Strawberry</span
+                >
+                <span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Peach Strawberry</span><span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Passion Fruit Lychee</span><span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Blueberry Lychee</span><span>105</span>
+              </div>
+              <div class="menu-row d-flex justify-content-between py-1">
+                <span>Green Apple Mango</span><span>105</span>
+              </div>
+              <p class="best-seller-title fw-bold mt-4">
+                Simple Moments. Perfect Brews.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto py-3">
+      <div class="container">
+        <div class="row align-items-start g-3 text-center text-md-start">
+          <!-- Column 1: Logo + Two-Column Vertical Navigation Links -->
+          <div
+            class="col-md-4 d-flex flex-column align-items-center align-items-md-start gap-2"
+          >
+            <a
+              href="index.html"
+              class="d-flex align-items-center gap-2 text-dark text-decoration-none mb-1"
+            >
+              <img
+                src="Photos/logo.webp"
+                alt="MAB Coffee Logo"
+                width="40"
+                height="40"
+                class="footer-logo rounded"
+                loading="lazy"
+              />
+              <span class="footer-brand-name">MAB Coffee</span>
+            </a>
+            <nav class="d-flex gap-4 text-start" aria-label="Footer navigation">
+              <div class="d-flex flex-column gap-2">
+                <a href="index.html" class="nav-link p-0 text-dark">Home</a>
+                <a href="product.html" class="nav-link p-0 text-dark">Menu</a>
+                <a href="gallery.html" class="nav-link p-0 text-dark"
+                  >Gallery</a
+                >
+              </div>
+              <div class="d-flex flex-column gap-2">
+                <a href="contact.html" class="nav-link p-0 text-dark"
+                  >Contact</a
+                >
+                <a href="about.html" class="nav-link p-0 text-dark">About Us</a>
+              </div>
+            </nav>
+          </div>
+
+          <!-- Column 2: Business Hours & Location -->
+          <div class="col-md-4 small">
+            <p class="footer-heading fw-bold mb-1">Visit Us</p>
+            <p class="fst-normal mb-1">
+              <strong>Business Hours:</strong><br />
+              Monday - Sunday (4:00PM - 12:00AM)
+            </p>
+            <p class="fst-normal mb-0">
+              <strong>Location:</strong><br />
+              374 JP Rizal, Catanghalan, Obando, Philippines, 3021
+            </p>
+          </div>
+
+          <!-- Column 3: Phone + Social Links -->
+          <div
+            class="col-md-4 d-flex flex-column align-items-center align-items-md-start gap-2 small"
+          >
+            <p class="footer-heading fw-bold mb-1">Connect With Us</p>
+            <a
+              href="tel:09454119680"
+              class="text-dark d-flex align-items-center gap-2"
+            >
+              <img
+                src="Photos/phone.webp"
+                alt="Phone Icon"
+                width="18"
+                height="18"
+                loading="lazy"
+              />
+              0945-411-9680
+            </a>
+            <a
+              href="https://www.facebook.com/mabcoffee08"
+              target="_blank"
+              class="text-dark d-flex align-items-center gap-2"
+            >
+              <img
+                src="Photos/facebook.webp"
+                alt="FB Icon"
+                width="18"
+                height="18"
+                loading="lazy"
+              />
+              Follow us on Facebook!
+            </a>
+            <a
+              href="https://www.instagram.com/mabcoffee/"
+              target="_blank"
+              class="text-dark d-flex align-items-center gap-2"
+            >
+              <img
+                src="Photos/instagram.webp"
+                alt="IG Icon"
+                width="18"
+                height="18"
+                loading="lazy"
+              />
+              Follow us on Instagram!
+            </a>
+          </div>
+        </div>
+
+        <p class="text-center text-body-secondary mt-2 mb-0 footer-copy">
+          &copy; 2026 MAB Coffee, All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

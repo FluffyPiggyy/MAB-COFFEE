@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <title>MAB Coffee | Home</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="MAB Coffee in Obando, Bulacan — handcrafted espresso, signature lattes, cheesecake milktea, fruit teas, and freshly baked cookies. Open daily 4:00 PM to 12:00 AM."
+    />
+    <link rel="icon" type="image/webp" href="Photos/logo.webp" />
+
+    <!-- Preconnect & Load Google Fonts in Parallel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload Above-the-Fold & LCP Assets -->
+    <link rel="preload" as="image" href="Photos/logo.webp" />
+    <link
+      rel="preload"
+      as="image"
+      href="Photos/CoffeeLEDSign.webp"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="video"
+      href="Videos/SeaSaltLatte.webm"
+      type="video/webm"
+    />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="CSS/home.css" />
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+    <header>
+      <nav class="navbar navbar-expand-sm navbar-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="Photos/logo.webp"
+              alt="MAB Coffee Logo"
+              width="48"
+              height="48"
+            />
+          </a>
+          <span class="navbar-title mb-0">MAB Coffee</span>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mynavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="product.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="container-fluid py-5 px-4" id="call-to-action">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <p class="fs-4 mb-1">Coffee?</p>
+              <h1 class="display-5 fw-bold mb-3">ALWAYS MAB COFFEE</h1>
+              <p class="lead text-body-secondary mb-3">
+                From coffee, non-coffee, signatures, foams, cheesecakes, milk
+                tea, and tea, <strong>MAB COFFEE</strong> got your cravings.
+              </p>
+              <p class="small mb-4">
+                <strong>Business Hours:</strong> Monday &ndash; Sunday (4:00 PM
+                &ndash; 12:00 AM)
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="product.html" class="btn rounded-pill px-4"
+                  >CHECK OUR MENU</a
+                >
+                <a href="about.html" class="btn rounded-pill px-4">ABOUT US</a>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 rounded-4 shadow-sm hero-showcase-box">
+                <div class="row g-3 text-center">
+                  <div class="col-4">
+                    <div class="bg-white p-2 rounded shadow-sm h-100">
+                      <span class="d-block small fw-bold text-uppercase mb-1"
+                        >Sea Salt <br />Latte</span
+                      >
+                      <video
+                        poster="Photos/Gallery/SeaSaltLatte.webp"
+                        class="w-100 rounded"
+                        autoplay
+                        loop
+                        muted
+                        playsinline
+                      >
+                        <source
+                          src="Videos/SeaSaltLatte.webm"
+                          type="video/webm"
+                        />
+                        <source
+                          src="Videos/SeaSaltLatte.mp4"
+                          type="video/mp4"
+                        />
+                      </video>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="bg-white p-2 rounded shadow-sm h-100">
+                      <span class="d-block small fw-bold text-uppercase mb-1"
+                        >Matcha Cream Latte</span
+                      >
+                      <video
+                        poster="Photos/Gallery/MatchaLatte.webp"
+                        class="w-100 rounded"
+                        autoplay
+                        loop
+                        muted
+                        playsinline
+                      >
+                        <source
+                          src="Videos/MatchaCreamLatte.webm"
+                          type="video/webm"
+                        />
+                        <source
+                          src="Videos/MatchaCreamLatte.mp4"
+                          type="video/mp4"
+                        />
+                      </video>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="bg-white p-2 rounded shadow-sm h-100">
+                      <span class="d-block small fw-bold text-uppercase mb-1"
+                        >Messy Taro Latte</span
+                      >
+                      <video
+                        poster="Photos/Gallery/MessyTaroLatte.webp"
+                        class="w-100 rounded"
+                        autoplay
+                        loop
+                        muted
+                        playsinline
+                      >
+                        <source
+                          src="Videos/MessyTaroLatte.webm"
+                          type="video/webm"
+                        />
+                        <source
+                          src="Videos/MessyTaroLatte.mp4"
+                          type="video/mp4"
+                        />
+                      </video>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- What's New at MAB? Band -->
+      <section class="container-fluid py-5" id="whats-new">
+        <div class="container text-center">
+          <h2 class="fw-bold mb-4 text-light">WHAT'S NEW AT MAB?</h2>
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+              <img
+                src="Photos/Gallery/SpanishLatte.webp"
+                alt="Spanish Latte"
+                width="300"
+                height="250"
+                class="img-fluid w-100 rounded-4 shadow-sm border border-2 border-light"
+                loading="lazy"
+              />
+              <p class="fw-semibold mt-2 mb-0 text-light">Spanish Latte</p>
+            </div>
+            <div class="col">
+              <img
+                src="Photos/Gallery/SeaSaltLatte.webp"
+                alt="Sea Salt Latte"
+                width="300"
+                height="250"
+                class="img-fluid w-100 rounded-4 shadow-sm border border-2 border-light"
+                loading="lazy"
+              />
+              <p class="fw-semibold mt-2 mb-0 text-light">Sea Salt Latte</p>
+            </div>
+            <div class="col">
+              <img
+                src="Photos/Gallery/StrawberryFoamLatte.webp"
+                alt="Strawberry Foam Latte"
+                width="300"
+                height="250"
+                class="img-fluid w-100 rounded-4 shadow-sm border border-2 border-light"
+                loading="lazy"
+              />
+              <p class="fw-semibold mt-2 mb-0 text-light">
+                Strawberry Foam Latte
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers & Find Us Here Section -->
+      <section class="container-fluid py-5" id="visit-us">
+        <div class="container">
+          <div class="row g-5 align-items-stretch">
+            <!-- Left Column: Our Best Sellers -->
+            <div class="col-lg-6 d-flex flex-column">
+              <h2 class="text-center fw-bold mb-4">OUR BEST SELLERS</h2>
+
+              <div
+                class="d-flex flex-column justify-content-between flex-grow-1 gap-3"
+              >
+                <div
+                  class="best-seller-card d-flex align-items-center p-2 rounded-3"
+                >
+                  <img
+                    src="Photos/Gallery/MessyTaroLatte.webp"
+                    alt="Messy Taro Latte"
+                    width="110"
+                    height="110"
+                    class="rounded me-3"
+                    loading="lazy"
+                  />
+                  <div class="text-center flex-grow-1 px-2">
+                    <h3 class="best-seller-title fw-bold mb-1">
+                      Messy Taro Latte
+                    </h3>
+                    <p class="small mb-0">
+                      A creamy and refreshing blend of rich taro and milk,
+                      topped with a smooth layer of foam.
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="best-seller-card d-flex align-items-center p-2 rounded-3"
+                >
+                  <img
+                    src="Photos/Gallery/Matcha Cloud Foam.webp"
+                    alt="Matcha Cloud Foam"
+                    width="110"
+                    height="110"
+                    class="rounded me-3"
+                    loading="lazy"
+                  />
+                  <div class="text-center flex-grow-1 px-2">
+                    <h3 class="best-seller-title fw-bold mb-1">
+                      Matcha Cloud Foam
+                    </h3>
+                    <p class="small mb-0">
+                      A refreshing matcha drink made with earthy green tea and
+                      creamy milk, topped with a light, fluffy cloud foam.
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="best-seller-card d-flex align-items-center p-2 rounded-3"
+                >
+                  <img
+                    src="Photos/Gallery/Signature.webp"
+                    alt="MAB Signature Latte"
+                    width="110"
+                    height="110"
+                    class="rounded me-3"
+                    loading="lazy"
+                  />
+                  <div class="text-center flex-grow-1 px-2">
+                    <h3 class="best-seller-title fw-bold mb-1">
+                      MAB Signature Latte
+                    </h3>
+                    <p class="small mb-0">
+                      Our house specialty crafted with bold espresso, velvety
+                      steamed milk, and a sweet, creamy finish. Smooth,
+                      comforting, and uniquely MAB—made for every coffee
+                      craving.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Find Us Here + Stay in Touch -->
+            <div class="col-lg-6 d-flex flex-column">
+              <h2 class="text-center fw-bold mb-4">FIND US HERE</h2>
+
+              <div
+                class="d-flex flex-column justify-content-between flex-grow-1"
+              >
+                <div>
+                  <div
+                    class="map-frame rounded-3 overflow-hidden shadow-sm mb-3"
+                  >
+                    <div class="ratio ratio-16x9">
+                      <iframe
+                        src="https://maps.google.com/maps?q=MAB%20Coffee&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        title="MAB Coffee Location Map"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                      ></iframe>
+                    </div>
+                  </div>
+
+                  <!-- Quick Action Pills -->
+                  <div
+                    class="d-flex flex-wrap justify-content-center gap-2 mb-3"
+                  >
+                    <a
+                      href="https://maps.app.goo.gl/zTAp9HgESHjR3DTq9"
+                      target="_blank"
+                      class="btn btn-sm rounded-pill px-3 pill-outline"
+                      >Get Directions</a
+                    >
+                    <a
+                      href="https://www.facebook.com/mabcoffee08"
+                      target="_blank"
+                      class="btn btn-sm rounded-pill px-3 pill-outline"
+                      >Facebook</a
+                    >
+                    <a
+                      href="https://www.instagram.com/mabcoffee/"
+                      target="_blank"
+                      class="btn btn-sm rounded-pill px-3 pill-outline"
+                      >Instagram</a
+                    >
+                  </div>
+                </div>
+
+                <!-- Stay in Touch Newsletter Box -->
+                <div
+                  class="stay-in-touch-box p-3 rounded-3 d-flex align-items-center gap-3"
+                >
+                  <div class="flex-grow-1">
+                    <h3 class="best-seller-title fw-bold mb-0">
+                      Stay in touch with Mab Coffee!
+                    </h3>
+                    <p class="small mb-2">
+                      Get latest updates, special promos, and more!
+                    </p>
+                    <form class="d-flex gap-2 newsletter-form">
+                      <label for="homeNewsletterEmail" class="visually-hidden"
+                        >Email address</label
+                      >
+                      <input
+                        type="email"
+                        id="homeNewsletterEmail"
+                        class="form-control form-control-sm rounded-pill"
+                        placeholder="mabcoffee@mail.com"
+                        required
+                      />
+                      <button
+                        type="submit"
+                        class="btn btn-sm rounded-pill px-3 text-nowrap"
+                      >
+                        Sign Up
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto py-3">
+      <div class="container">
+        <div class="row align-items-start g-3 text-center text-md-start">
+          <!-- Column 1: Logo + Two-Column Vertical Navigation Links -->
+          <div
+            class="col-md-4 d-flex flex-column align-items-center align-items-md-start gap-2"
+          >
+            <a
+              href="index.html"
+              class="d-flex align-items-center gap-2 text-dark text-decoration-none mb-1"
+            >
+              <img
+                src="Photos/logo.webp"
+                alt="MAB Coffee Logo"
+                width="40"
+                height="40"
+                class="footer-logo rounded"
+                loading="lazy"
+              />
+              <span class="footer-brand-name">MAB Coffee</span>
+            </a>
+            <nav class="d-flex gap-4 text-start" aria-label="Footer navigation">
+              <div class="d-flex flex-column gap-2">
+                <a href="index.html" class="nav-link p-0 text-dark">Home</a>
+                <a href="product.html" class="nav-link p-0 text-dark">Menu</a>
+                <a href="gallery.html" class="nav-link p-0 text-dark"
+                  >Gallery</a
+                >
+              </div>
+              <div class="d-flex flex-column gap-2">
+                <a href="contact.html" class="nav-link p-0 text-dark"
+                  >Contact</a
+                >
+                <a href="about.html" class="nav-link p-0 text-dark">About Us</a>
+              </div>
+            </nav>
+          </div>
+
+          <!-- Column 2: Business Hours & Location -->
+          <div class="col-md-4 small">
+            <p class="footer-heading fw-bold mb-1">Visit Us</p>
+            <p class="fst-normal mb-1">
+              <strong>Business Hours:</strong><br />
+              Monday - Sunday (4:00PM - 12:00AM)
+            </p>
+            <p class="fst-normal mb-0">
+              <strong>Location:</strong><br />
+              374 JP Rizal, Catanghalan, Obando, Philippines, 3021
+            </p>
+          </div>
+
+          <!-- Column 3: Phone + Social Links -->
+          <div
+            class="col-md-4 d-flex flex-column align-items-center align-items-md-start gap-2 small"
+          >
+            <p class="footer-heading fw-bold mb-1">Connect With Us</p>
+            <a
+              href="tel:09454119680"
+              class="text-dark d-flex align-items-center gap-2"
+            >
+              <img
+                src="Photos/phone.webp"
+                alt="Phone Icon"
+                width="18"
+                height="18"
+                loading="lazy"
+              />
+              0945-411-9680
+            </a>
+            <a
+              href="https://www.facebook.com/mabcoffee08"
+              target="_blank"
+              class="text-dark d-flex align-items-center gap-2"
+            >
+              <img
+                src="Photos/facebook.webp"
+                alt="FB Icon"
+                width="18"
+                height="18"
+                loading="lazy"
+              />
+              Follow us on Facebook!
+            </a>
+            <a
+              href="https://www.instagram.com/mabcoffee/"
+              target="_blank"
+              class="text-dark d-flex align-items-center gap-2"
+            >
+              <img
+                src="Photos/instagram.webp"
+                alt="IG Icon"
+                width="18"
+                height="18"
+                loading="lazy"
+              />
+              Follow us on Instagram!
+            </a>
+          </div>
+        </div>
+
+        <p class="text-center text-body-secondary mt-2 mb-0 footer-copy">
+          &copy; 2026 MAB Coffee, All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
