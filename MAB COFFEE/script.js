@@ -1,6 +1,5 @@
 const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
-// 1. Highlight active navigation link in the header
 const navLinks = document.querySelectorAll(".navbar .nav-link");
 navLinks.forEach(function (link) {
   if (link.getAttribute("href") === currentPage) {
@@ -9,7 +8,6 @@ navLinks.forEach(function (link) {
   }
 });
 
-// 2. Cross-Device Video Autoplay (Desktop, Tablet & Mobile)
 const autoVideos = document.querySelectorAll("main video");
 
 autoVideos.forEach(function (video) {
@@ -32,7 +30,6 @@ autoVideos.forEach(function (video) {
   }
 });
 
-// 3. Contact Us Form Front-End Validation (contact.html)
 const contactNameInput = document.getElementById("contactName");
 const contactEmailInput = document.getElementById("contactEmail");
 const contactMessageInput = document.getElementById("contactMessage");
@@ -80,7 +77,6 @@ if (contactNameInput && contactEmailInput && contactMessageInput) {
   });
 }
 
-// 4. Newsletter "Stay in touch" Form Validation (index.html & contact.html)
 const newsletterForms = document.querySelectorAll(".newsletter-form");
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -107,7 +103,6 @@ newsletterForms.forEach(function (form) {
   });
 });
 
-// 5. Gallery Lightbox Modal for Photos & Videos (gallery.html)
 if (currentPage === "gallery.html") {
   const galleryMedia = document.querySelectorAll(
     "main .gallery-grid img, main .gallery-grid video",

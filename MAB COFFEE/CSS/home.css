@@ -1,5 +1,3 @@
-/* CSS CODE FOR MAB COFFEE - 2ITB */
-
 * {
   box-sizing: border-box;
 }
@@ -70,7 +68,6 @@ iframe {
   border: 0;
 }
 
-/* Header & Navigation */
 .navbar {
   background-color: #f4efea !important;
   border-bottom: 3px solid hsl(23, 59%, 45%) !important;
@@ -110,7 +107,6 @@ iframe {
   border-bottom: 2px solid #8c4a20;
 }
 
-/* Buttons (WCAG High Contrast) */
 .btn {
   background-color: #8c4a20;
   color: #ffffff;
@@ -137,14 +133,12 @@ iframe {
   color: #f4efea !important;
 }
 
-/* Solid Terracotta Bands & Cards */
 #contact-form,
 .about-card {
   background-color: hsl(23, 59%, 45%);
   color: whitesmoke;
 }
 
-/* Tinted LED Sign Background for What's New, Our Team & Stay in Touch */
 #whats-new,
 #about-team,
 #stay-in-touch-band {
@@ -158,7 +152,6 @@ iframe {
   color: whitesmoke;
 }
 
-/* Tinted Coffee.webp Background for Menu & Gallery Pages */
 #menu-sheet,
 #gallery-sheet {
   background-color: #f4efea;
@@ -171,7 +164,6 @@ iframe {
   background-attachment: fixed;
 }
 
-/* Homepage Hero */
 #call-to-action {
   background-color: #f4efea;
 }
@@ -191,13 +183,11 @@ iframe {
   object-fit: cover;
 }
 
-/* What's New Cards */
 #whats-new img {
   height: 250px;
   object-fit: cover;
 }
 
-/* Best Sellers & Find Us Here */
 .best-seller-card {
   background-color: #f4efea;
   border: 2px solid hsl(23, 59%, 45%);
@@ -219,7 +209,6 @@ iframe {
   border: 2px solid hsl(23, 59%, 45%);
 }
 
-/* Menu Page (product.html) */
 .best-seller-star {
   color: hsl(23, 59%, 45%);
   font-size: 1.1rem;
@@ -235,7 +224,6 @@ iframe {
   background-color: hsla(23, 59%, 45%, 0.1);
 }
 
-/* Gallery Page (gallery.html) & Lightbox Modal */
 .gallery-grid img,
 .gallery-grid video {
   height: 220px;
@@ -259,7 +247,6 @@ iframe {
   object-fit: contain;
 }
 
-/* Contact Page (contact.html) */
 #contact-form .contact-band-title,
 #stay-in-touch-band .contact-band-title {
   color: whitesmoke;
@@ -303,7 +290,6 @@ iframe {
   max-width: 360px;
 }
 
-/* About Us Page (about.html) */
 .accent-rule {
   border-top: 3px solid hsl(23, 59%, 45%);
   opacity: 1;
@@ -376,7 +362,6 @@ iframe {
   color: #2a1b14;
 }
 
-/* Footer */
 footer {
   background-color: #f4efea;
   border-top: 3px solid hsl(23, 59%, 45%) !important;
