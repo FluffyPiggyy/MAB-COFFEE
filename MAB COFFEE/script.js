@@ -9,18 +9,26 @@ navLinks.forEach(function (link) {
   }
 });
 
-// 2. Desktop-Only Video Autoplay (prevents mobile data/battery drain)
-const isDesktop = window.matchMedia("(min-width: 768px)").matches;
+// 2. Cross-Device Video Autoplay (Desktop, Tablet & Mobile)
 const autoVideos = document.querySelectorAll("main video");
 
 autoVideos.forEach(function (video) {
-  if (isDesktop) {
-    video.muted = true;
-    video.play().catch(function () {});
-  } else {
-    video.pause();
-    video.removeAttribute("autoplay");
-    video.setAttribute("controls", "");
+  video.muted = true;
+  video.playsInline = true;
+  video.setAttribute("muted", "");
+  video.setAttribute("playsinline", "");
+
+  const playPromise = video.play();
+  if (playPromise !== undefined) {
+    playPromise.catch(function () {
+      function resumeOnInteract() {
+        video.play();
+        document.removeEventListener("touchstart", resumeOnInteract);
+        document.removeEventListener("click", resumeOnInteract);
+      }
+      document.addEventListener("touchstart", resumeOnInteract, { once: true });
+      document.addEventListener("click", resumeOnInteract, { once: true });
+    });
   }
 });
 
